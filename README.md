@@ -194,7 +194,7 @@ AI assistant powered by **Ollama (DeepSeek-R1:7b)** running locally.
 
 | Email | Password | Role |
 |-------|----------|------|
-| `parameshlogaa@gmail.com` | `PE42026` | Primary Admin |
+| Set by `PRIMARY_ADMIN_EMAIL` | Set by `PRIMARY_ADMIN_PASSWORD` | Primary Admin |
 | `test_manufacturer@example.com` | `Test@12345` | Manufacturing User |
 | `test_wholesaler@example.com` | `Test@12345` | Wholesale User |
 

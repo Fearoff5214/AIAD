@@ -9,10 +9,10 @@
 
 ## Primary admin account
 
-- Username: `parameshlogaa@gmail.com`
-- Password: `PE42026`
+- Username: the value of the `PRIMARY_ADMIN_EMAIL` environment variable
+- Password: the value of the `PRIMARY_ADMIN_PASSWORD` environment variable
 
-This is the current primary admin account for the running deployment. Use it for the first admin login and change the password after first access in a production environment.
+Set both before first startup. Use this account for the first admin login and change the password after first access in a production environment.
 
 ## Prerequisites
 
@@ -56,7 +56,7 @@ After startup, the terminal prints the main links:
 
 ## Admin flow
 
-1. Log in with `parameshlogaa@gmail.com` and `PE42026`.
+1. Log in with the primary admin account (`PRIMARY_ADMIN_EMAIL` / `PRIMARY_ADMIN_PASSWORD`).
 2. Open the Admin Page.
 3. Assign admins to tenants, grant access, and use the embedded GST Copilot if needed.
 
